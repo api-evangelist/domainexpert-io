@@ -65,4 +65,124 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 Domain Expert is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://domainexpert.io/
+
+**Areas:** Domain Lookup · WHOIS · DNS · SSL · Hosting · Email Security · Domain Monitoring · Domain Tools
+
+## Domain Expert on APIs.io
+
+Everything profiled for Domain Expert is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/domainexpert-io/](https://apis.io/providers/domainexpert-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Domain Expert API](https://apis.io/apis/domainexpert-io/domain-expert-api/) — Provides domain WHOIS, DNS, SSL and related lookup services.
+- [Domain Expert API](https://apis.io/apis/domainexpert-io/domainexpert-io-api/) — Domain Expert API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1AppraisalResponse](https://apis.io/schemas/domainexpert-io/domainexpert-io-get-api-v1-appraisal-response/)
+- [GetApiV1AvailabilityResponse](https://apis.io/schemas/domainexpert-io/domainexpert-io-get-api-v1-availability-response/)
+- [GetApiV1BlacklistResponse](https://apis.io/schemas/domainexpert-io/domainexpert-io-get-api-v1-blacklist-response/)
+- [GetApiV1DnsResponse](https://apis.io/schemas/domainexpert-io/domainexpert-io-get-api-v1-dns-response/)
+- [GetApiV1EmailResponse](https://apis.io/schemas/domainexpert-io/domainexpert-io-get-api-v1-email-response/)
+- [GetApiV1WhoisResponse](https://apis.io/schemas/domainexpert-io/domainexpert-io-get-api-v1-whois-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Domainexpert Io Context](https://apis.io/jsonld/domainexpert-io/domainexpert-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Domain Expert API Rules](https://apis.io/rules/domainexpert-io/domainexpert-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Domain Expert Domain Security](https://apis.io/security/domainexpert-io/domainexpert-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Domain Expert Plans Pricing](https://apis.io/plans/domainexpert-io/domainexpert-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://domainexpert.io/)
+- [Documentation](https://domainexpert.io/guides)
+- [Pricing](https://domainexpert.io/pricing)
+- [Terms of service](https://domainexpert.io/terms)
+- [Privacy policy](https://domainexpert.io/privacy)
+- [Status](https://domainexpert.io/status)
+
+## API Evangelist rating
+
+**Kin Score 44.7** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 57.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 19.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/domainexpert-io/](https://apis.io/providers/domainexpert-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Domain Expert: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/domainexpert-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
